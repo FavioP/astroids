@@ -39,14 +39,13 @@ def main():
                 state = False
             for shot in shots:
                 if shot.collision(rock):
-                    rock.kill()
+                    rock.split()
         screen.fill("black")
 
         for drew in drawable:
             drew.draw(screen)
 
         pygame.display.flip()
-        print(state)
         dt = game_time.tick(60) / 1000
     
     print("Game over!")

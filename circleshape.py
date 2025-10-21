@@ -22,7 +22,6 @@ class CircleShape(pygame.sprite.Sprite):
         pass
 
     def collision(self, circle):
-        #print(int(self.position.distance_to(circle.position)) <= (self.radius + circle.radius))
         if int(self.position.distance_to(circle.position)) <= (self.radius + circle.radius):
             return True
         else:
